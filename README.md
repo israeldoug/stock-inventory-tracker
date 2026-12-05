@@ -1,5 +1,7 @@
 # Stock room — Inventory Tracker
 
+Live app: [https://israeldoug.github.io/stock-inventory-tracker/](https://israeldoug.github.io/stock-inventory-tracker/)
+
 A polished front-end inventory tracker for tracking notebook and stationery stock: search, category and low-stock filters, quantity steppers, in-place editing, sorting, and low-stock alerts with a shelf-bar chart.
 
 **Live site:** Deployed for GitHub Pages (project site `stock-inventory-tracker`).
